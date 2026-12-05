@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📊 Superstore Sales & Profitability — Data Visualization & EDA
+# 📊 Superstore Sales & Profitability — Data Visualization
 
 **An end-to-end exploratory data analysis and visual storytelling project on US retail performance (2014–2017), built for CodeAlpha Task 3.**
 
